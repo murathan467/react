@@ -1,0 +1,3 @@
+npm create vite@latest komutu ile dosyanın kuruluacağı konuma gidip kodu çalıştır ve hazır react şablonu verir
+istedğin şekilde doldur ve ardından npm run dev ile localhosta aktarılır
+npm i react-router ile reacta router mantığı eklenir
